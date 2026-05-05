@@ -99,7 +99,7 @@ export function Contact() {
              className="h-[600px] w-full rounded-2xl overflow-hidden bg-gray-800 border border-white/10 shadow-2xl relative"
           >
             <iframe 
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1s0x864c2ca3bc045ee7%3A0xe7646cd68f86f7b9!2s3535%20Firewheel%20Dr%2C%20Flower%20Mound%2C%20TX%2075028!5e0!3m2!1sen!2sus!4v1715012345678!5m2!1sen!2sus" 
+              src="https://maps.google.com/maps?width=100%25&amp;height=600&amp;hl=en&amp;q=3535%20Firewheel%20Dr,%20Flower%20Mound,%20TX%2075028,%20United%20States&amp;t=&amp;z=14&amp;ie=UTF8&amp;iwloc=B&amp;output=embed" 
               width="100%" 
               height="100%" 
               style={{ border: 0 }} 
